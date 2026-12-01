@@ -1,0 +1,179 @@
+body {font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #8b2428, #be3236);
+      display: flex;
+      /* height: 100vh; */
+      margin: 0;
+      padding: 10px;}
+
+a {text-decoration: None;
+   color : #8b2428}
+
+.frontpage {display: flex;
+            justify-content: center;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 1000px;}
+
+
+
+.topbar {display:flex;
+        justify-content: center;
+        padding: 8px;
+        
+    
+    img {display: flex;
+            width: 120px;
+            border-radius: 50%;
+            /* border: 6px solid #248B87; */
+        }
+    ul {
+        display: flex;
+        margin: 0;
+        padding: 0;
+        gap: 16px;
+        align-items: center;}}
+
+
+.resume{display: flex;
+        max-width: 1000px;
+        padding: 30px;
+        background: white;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+
+
+
+        .job {display: flex;
+              justify-content: space-between;
+              margin-right: 12px;
+            }
+        .highlights {display: flex;
+                    justify-content: space-evenly;
+                    margin-top: -24px;
+                    margin-bottom: -24px;
+                    font-size: 12px
+                
+                ul {
+                display: inline-block;
+                padding: 0;
+                margin: .5rem;
+                text-align: center;
+                background-color: #fff;
+                }
+                li { display: inline;
+                    font-size: 12px; }
+                li a { white-space: nowrap; }
+                li:after {
+                content: " ";
+                letter-spacing: 1em;
+                background: center center no-repeat url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOwAAADsABataJCQAAABl0RVh0U29mdHdhcmUAcGFpbnQubmV0IDQuMC4xMkMEa+wAAAAnSURBVBhXY/Dz89MA4sNA/B9Ka4AEYQIwfBgkiCwAxjhVopnppwEApxQqhnyQ+VkAAAAASUVORK5CYII=);
+            }
+                body { background-color: #ffffff; }
+            }
+
+        .personal {display: inline-block;
+                   text-align: left;}
+        .header {display: flex;
+                text-align:center;}
+        .sidebar {display: flex;
+                  /* flex-shrink: 0; */
+                 background: white;
+                /* box-shadow: 0 10px 30px rgba(0,0,0,0.1); */
+                border-radius: 10px;
+                padding: 15px;}
+        .main {text-align:left;
+               margin-left: 16px;
+               background: white;
+               border-radius: 10px;
+               padding:15px;}
+        
+        img {
+            width: 120px;
+            border-radius: 50%;
+            /* border: 6px solid #248B87; */
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size: 18px;
+            color: #333}
+        
+        h2 {border-bottom: 2px solid #8b2428;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-size: 14px;
+            color: #000000;
+            text-align: left;}
+        
+        h3 {
+            font-size: 14px;
+            color:#000000}
+
+
+
+        p, li {
+            color: #000000;
+            font-size: 12px;
+        }
+
+        .skills{
+            .bar{
+                height: 10px;
+                background: #e0e0e0;
+                border_radius: 5px;
+                margin: 5px 0;
+                overflow: hidden;
+            }
+            .html {
+                width: 90%;
+                background-color: orangered;
+            }
+            .css {
+                width: 85%;
+                background-color: blue;
+            }
+
+            .responsive {
+                width: 80%;
+                background-color: blueviolet;
+            }
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: #8b2428;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+            margin-top: 20px;
+            transition: : all 0.3s ease-in-out;
+            &:hover: {
+                background-color: pink;
+            }
+
+        }
+    }
+
+    @media print {
+        
+        body {
+            background: white;
+        }
+        .resume {
+            box-shadow: none;
+            padding: 0px;
+            button {
+            display: none;
+            }
+        }
+    }
+
+    i {color: #8b2428}
