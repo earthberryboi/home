@@ -3,7 +3,8 @@ body {font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       display: flex;
       /* height: 100vh; */
       margin: 0;
-      padding: 10px;}
+      padding: 10px;
+      justify-content: center;}
 
 a {text-decoration: None;
    color : #8b2428}
@@ -256,4 +257,4 @@ p.section {
 i {color: #8b2428;
    font-size: 1.5em;}
 
-p {text-align:justify}
+p {text-align:justifycd }
